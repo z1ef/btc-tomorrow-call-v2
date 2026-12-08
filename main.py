@@ -42,7 +42,8 @@ WEEKLY_CLOSE = 46390        # BTC weekly close, Dec 7 (Bitstamp)
 # The chain: squeeze grinds halfway from the current price to the
 # $49,000 cluster, capped by pre-Fed caution (Dec 9 decision, 25bp
 # hike ~96% priced; Dec 7 ETF flow unpublished, so no spot inflow
-# confirmed yet).
+# confirmed yet). The midpoint is rounded to the nearest $100 so the
+# call reads as a level, not a false-precision quote.
 CALL_PRICE = round(((CURRENT_PRICE + CLUSTER) / 2) / 100) * 100  # 48,400
 INVALIDATION = round(WEEKLY_CLOSE / 100) * 100                  # 46,400
 
